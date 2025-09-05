@@ -1,0 +1,82 @@
+# Gitignore for a Node.js & React Project
+
+# =========================================================================
+# GENERAL
+# =========================================================================
+
+# Dependency directories
+# This is the most important one! Never commit your node modules.
+node_modules/
+
+# Environment variables
+# Contains secrets and keys. A .env.example file should be committed instead.
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Log files
+*.log
+npm-debug.log*
+yarn-error.log
+yarn-debug.log
+pnpm-debug.log
+
+# =========================================================================
+# FRONTEND (React, Vite, Create React App)
+# =========================================================================
+
+# Build output directories
+/build
+/dist
+/.next/
+/out/
+
+# Vite specific cache
+.vite
+
+# Create React App specific files
+.pnp.js
+.pnp.loader.mjs
+
+# =========================================================================
+# BACKEND (Node.js)
+# =========================================================================
+
+# Serverless function output
+.vercel
+.netlify
+
+# Nodemon configuration for development
+nodemon.json
+
+# =========================================================================
+# DEVELOPMENT & SYSTEM
+# =========================================================================
+
+# IDE / Editor directories
+.idea/
+.vscode/*
+# It can be useful to commit specific VSCode settings for the team
+# If so, uncomment the lines below to allow them
+# !.vscode/settings.json
+# !.vscode/tasks.json
+# !.vscode/launch.json
+# !.vscode/extensions.json
+
+# Test reports
+coverage/
+.nyc_output/
+
+# Operating System generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Optional files
+.npm
